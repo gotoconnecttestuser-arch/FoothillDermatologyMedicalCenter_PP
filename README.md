@@ -24,17 +24,13 @@ We use this information to:
 Our SMS program is intended for customer care. It is not intended for promotional or marketing messages.
 
 ## Contact Information
-If you have questions about this message or our privacy practices, please contact the sender using the contact information provided with the message.
+If you have questions about our SMS program or privacy practices, you may contact the message sender directly using the contact information provided in the message you received.
 
-## Data Sharing and Transfers
-Consumer data will not be transferred to external organizations except as strictly necessary to provide the SMS service. Such transfers are not permitted for any other purpose.
+## Use and Sharing of Consumer Data
+Consumer data will not be sold, transferred, or shared with external organizations except as strictly necessary with vendors or service providers that support operation of the SMS program. Any such vendors or service providers may use consumer data only to provide those services and not for their own use.
 
-## Safeguards Against Unauthorized Sharing
-
-Access controls are used to limit who can view or handle consumer data.
-Data-use restrictions are applied to prevent unauthorized sharing or misuse.
-Confidentiality obligations apply to personnel handling consumer data.
-Internal review and monitoring are used to help ensure compliance with these safeguards.
+## Data Protection
+We use safeguards designed to protect consumer data against unauthorized sharing, including limited access controls, confidentiality obligations, and restricted-use requirements for any permitted service providers supporting the SMS program.
 
 ## Your Choices
 
